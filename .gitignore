@@ -1,0 +1,23 @@
+# BACKEND
+/target
+/.mvn
+*.class
+*.jar
+*.war
+*.log
+
+# FRONTEND
+node_modules/
+build/
+dist/
+
+# ENV
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# SO
+Thumbs.db
+.DS_Store
